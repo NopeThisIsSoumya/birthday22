@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Vai ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating stars -->
+    <div class="stars">
+        <span>★</span>
+        <span>✦</span>
+        <span>★</span>
+        <span>✧</span>
+        <span>★</span>
+        <span>✦</span>
+        <span>★</span>
+        <span>✧</span>
+        <span>★</span>
+        <span>✦</span>
+    </div>
+
+
+    <!-- ================================================= -->
+    <!-- PAGE 1 : PASSCODE -->
+    <!-- ================================================= -->
+
+    <section id="passwordPage" class="page active">
+
+        <div class="password-layout">
+
+            <div class="password-photo-box">
+
+                <div class="flower-frame">
+
+                    <img src="main.jpg"
+                         alt="Birthday photo"
+                         class="password-photo"
+                         onerror="this.style.display='none'; document.getElementById('photoFallback1').style.display='flex';">
+
+                    <div id="photoFallback1" class="photo-fallback">
+                        🎂
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="password-box">
+
+                <h1>Enter a passcode</h1>
+
+                <div class="password-display">
+                    <span id="dot1"></span>
+                    <span id="dot2"></span>
+                    <span id="dot3"></span>
+                    <span id="dot4"></span>
+                </div>
+
+                <div id="passcodeMessage"></div>
+
+                <div class="keypad">
+
+                    <button onclick="pressKey('1')">1</button>
+                    <button onclick="pressKey('2')">2</button>
+                    <button onclick="pressKey('3')">3</button>
+
+                    <button onclick="pressKey('4')">4</button>
+                    <button onclick="pressKey('5')">5</button>
+                    <button onclick="pressKey('6')">6</button>
+
+                    <button onclick="pressKey('7')">7</button>
+                    <button onclick="pressKey('8')">8</button>
+                    <button onclick="pressKey('9')">9</button>
+
+                    <button onclick="clearPassword()">*</button>
+                    <button onclick="pressKey('0')">0</button>
+                    <button onclick="deleteKey()">#</button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================================= -->
+    <!-- PAGE 2 : DO YOU WANNA SEE IT -->
+    <!-- ================================================= -->
+
+    <section id="welcomePage" class="page">
+
+        <div class="welcome-content">
+
+            <h1>
+                Hey! I made something for you
+                <br>
+                do you wanna see it?
+            </h1>
+
+            <div class="cute-character">
+                🐶
+            </div>
+
+            <div class="button-row">
+
+                <button class="big-button yes-button"
+                        onclick="showBirthday()">
+                    YES
+                </button>
+
+                <button class="big-button no-button"
+                        onclick="showNoPage()">
+                    NO
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================================= -->
+    <!-- PAGE 3 : NO PAGE -->
+    <!-- ================================================= -->
+
+    <section id="noPage" class="page">
+
+        <div class="welcome-content">
+
+            <h1>
+                SERIOUSLY?! HOW DARE YOU HMPH 😤
+            </h1>
+
+            <div class="angry-character">
+                🐶
+            </div>
+
+            <button class="big-button yes-button"
+                    onclick="goBackWelcome()">
+                Go back
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================================= -->
+    <!-- PAGE 4 : HAPPY BIRTHDAY -->
+    <!-- ================================================= -->
+
+    <section id="birthdayPage" class="page">
+
+        <div class="birthday-content">
+
+            <div class="birthday-title">
+
+                <span>H</span>
+                <span>A</span>
+                <span>P</span>
+                <span>P</span>
+                <span>Y</span>
+
+            </div>
+
+
+            <div class="main-photo-frame">
+
+                <img src="main.jpeg"
+                     alt="Birthday boy"
+                     class="main-photo"
+                     onerror="this.style.display='none'; document.getElementById('photoFallback2').style.display='flex';">
+
+                <div id="photoFallback2" class="photo-fallback">
+                    🎂
+                </div>
+
+                <div class="party-hat">🎉</div>
+
+            </div>
+
+
+            <div class="birthday-title bottom-title">
+
+                <span>B</span>
+                <span>I</span>
+                <span>R</span>
+                <span>T</span>
+                <span>H</span>
+                <span>D</span>
+                <span>A</span>
+                <span>Y</span>
+
+            </div>
+
+
+            <h2 class="vai-text">
+                VAI ❤️
+            </h2>
+
+            <button class="continue-button"
+                    onclick="startHeartAnimation()">
+                Continue ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================================= -->
+    <!-- PAGE 5 : ARROW + HEART -->
+    <!-- ================================================= -->
+
+    <section id="heartPage" class="page">
+
+        <div class="heart-content">
+
+            <h1 id="heartTitle">
+                A little birthday surprise...
+            </h1>
+
+            <div class="heart-scene">
+
+                <div id="arrow" class="arrow">
+                    🏹
+                </div>
+
+                <div id="heart" class="heart">
+                    ❤️
+                </div>
+
+                <div id="sparkles" class="sparkles">
+                    ✨ ✦ ✨
+                </div>
+
+            </div>
+
+            <h2 id="heartMessage" class="hidden-message">
+                A special day for a very special vai ❤️
+            </h2>
+
+            <button id="treeButton"
+                    class="continue-button hidden"
+                    onclick="showTreePage()">
+                See the surprise 🌳
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================================= -->
+    <!-- PAGE 6 : BIRTHDAY TREE -->
+    <!-- ================================================= -->
+
+    <section id="treePage" class="page">
+
+        <div class="tree-content">
+
+            <h1>
+                May your life always be filled
+                with happiness, laughter & success ✨
+            </h1>
+
+            <div class="tree-scene">
+
+                <div class="tree">
+                    <div class="trunk"></div>
+
+                    <div class="tree-top">
+                        <span>❤️</span>
+                        <span>💜</span>
+                        <span>💗</span>
+                        <span>❤️</span>
+                        <span>💛</span>
+                        <span>💜</span>
+                        <span>💗</span>
+                    </div>
+                </div>
+
+                <div class="ground"></div>
+
+            </div>
+
+            <h2>
+                Keep growing, keep smiling, Vai! 🌸
+            </h2>
+
+            <button class="continue-button"
+                    onclick="showItemsPage()">
+                Next 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================================= -->
+    <!-- PAGE 7 : THREE ITEMS -->
+    <!-- ================================================= -->
+
+    <section id="itemsPage" class="page">
+
+        <div class="items-content">
+
+            <h1>
+                Click on each item to open ✨
+            </h1>
+
+            <div class="items">
+
+                <!-- CAMERA -->
+                <button class="item camera"
+                        onclick="showMemories()">
+
+                    <div class="camera-body">
+                        <div class="camera-lens"></div>
+                        <div class="camera-button"></div>
+                    </div>
+
+                    <span>Memories</span>
+
+                </button>
+
+
+                <!-- ENVELOPE -->
+                <button class="item envelope"
+                        onclick="showLetter()">
+
+                    <div class="envelope-shape">
+                        💌
+                    </div>
+
+                    <span>Letter</span>
+
+                </button>
+
+
+                <!-- CASSETTE -->
+                <button class="item cassette"
+                        onclick="showMusic()">
+
+                    <div class="cassette-body">
+
+                        <div class="cassette-label">
+                            VAI ❤️
+                        </div>
+
+                        <div class="cassette-holes">
+                            ●────────●
+                        </div>
+
+                    </div>
+
+                    <span>Music</span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================================= -->
+    <!-- PAGE 8 : MEMORIES -->
+    <!-- ================================================= -->
+
+    <section id="memoriesPage" class="page">
+
+        <div class="memories-content">
+
+            <h1 class="memory-heading">
+                Memories ❤️
+            </h1>
+
+            <div class="fake-search">
+                🔍 Moments with Vai ❤️
+            </div>
+
+            <div class="memory-tabs">
+                <span>All</span>
+                <span>Images</span>
+                <span>Moments</span>
+                <span>Memories</span>
+            </div>
+
+
+            <div class="gallery">
+
+                <div class="memory-card">
+                    <img src="memory1.jpeg"
+                         alt="Memory 1"
+                         onerror="this.src='main.jpeg'">
+                </div>
+
+                <div class="memory-card">
+                    <img src="memory2.jpeg"
+                         alt="Memory 2"
+                         onerror="this.src='main.jpeg'">
+                </div>
+
+                <div class="memory-card">
+                    <img src="memory3.jpeg"
+                         alt="Memory 3"
+                         onerror="this.src='main.jpeg'">
+                </div>
+
+                <div class="memory-card">
+                    <img src="memory4.jpeg"
+                         alt="Memory 4"
+                         onerror="this.src='main.jpeg'">
+                </div>
+
+                <div class="memory-card">
+                    <img src="memory5.jpeg"
+                         alt="Memory 5"
+                         onerror="this.src='main.jpeg'">
+                </div>
+
+                <div class="memory-card">
+                    <img src="memory6.jpeg"
+                         alt="Memory 6"
+                         onerror="this.src='main.jpeg'">
+                </div>
+
+            </div>
+
+
+            <button class="continue-button"
+                    onclick="showItemsPage()">
+                ← Back
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================================= -->
+    <!-- PAGE 9 : LETTER -->
+    <!-- ================================================= -->
+
+    <section id="letterPage" class="page">
+
+        <div class="letter-content">
+
+            <div class="letter-paper">
+
+                <div class="letter-decoration">
+                    💌
+                </div>
+
+                <h1>
+                    Dear Vai ❤️
+                </h1>
+
+                <p>
+                    Happy Birthday to someone who is much more
+                    than just a friend.
+                </p>
+
+                <p>
+                    Some people enter our lives as friends,
+                    but slowly become family.
+                    You're one of those people.
+                </p>
+
+                <p>
+                    Thank you for all the laughs, random talks,
+                    crazy moments and unforgettable memories.
+                </p>
+
+                <p>
+                    I hope this new year of your life brings you
+                    happiness, success, good health, peace and
+                    lots of reasons to smile.
+                </p>
+
+                <p>
+                    No matter where life takes us,
+                    I hope our bond always stays the same.
+                </p>
+
+                <h2>
+                    Happy Birthday, Vai! 🎂❤️
+                </h2>
+
+                <p class="signature">
+                    — Your forever friend 🫶
+                </p>
+
+            </div>
+
+
+            <button class="continue-button"
+                    onclick="showItemsPage()">
+                ← Back
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================================= -->
+    <!-- PAGE 10 : MUSIC -->
+    <!-- ================================================= -->
+
+    <section id="musicPage" class="page">
+
+        <div class="music-content">
+
+            <h1>
+                A little music for you 🎵
+            </h1>
+
+            <div class="music-player">
+
+                <div class="music-screen">
+
+                    <div class="music-icon">
+                        🎵
+                    </div>
+
+                    <h2>
+                        Birthday Vibes
+                    </h2>
+
+                    <p>
+                        For the birthday boy 🎂
+                    </p>
+
+                </div>
+
+
+                <!-- Put your own audio file here if you have one -->
+                <audio id="birthdayAudio" controls>
+
+                    <source src="birthday.mp3"
+                            type="audio/mpeg">
+
+                    Your browser does not support audio.
+
+                </audio>
+
+                <p class="music-note">
+                   
+                    <b>birthday.mp3</b>.
+                </p>
+
+            </div>
+
+
+            <button class="continue-button"
+                    onclick="showFinalPage()">
+                Continue ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================================= -->
+    <!-- PAGE 11 : FINAL MESSAGE -->
+    <!-- ================================================= -->
+
+    <section id="finalPage" class="page">
+
+        <div class="final-content">
+
+            <div class="final-photo-frame">
+
+                <img src="childhood.jpeg"
+                     alt="Childhood memory"
+                     class="final-photo"
+                     onerror="this.src='main.jpeg'">
+
+            </div>
+
+
+            <h1>
+                Happy Birthday Vai! 🎂❤️
+            </h1>
+
+            <div class="final-message">
+
+                <p>
+                    Some friends become family without
+                    sharing the same blood.
+                </p>
+
+                <p>
+                    You're one of those people.
+                </p>
+
+                <p>
+                    May all the good things you've been
+                    waiting for finally find you this year.
+                </p>
+
+                <p>
+                    Keep smiling.
+                    Keep shining.
+                    Keep being you. ✨
+                </p>
+
+                <p class="big-love">
+                    Happy Birthday, Vai! 🫶
+                </p>
+
+            </div>
+
+
+            <div class="confetti">
+                🎉 🎈 ✨ 🎂 ✨ 🎈 🎉
+            </div>
+
+            <button class="continue-button"
+                    onclick="restartWebsite()">
+                Start Again 🔄
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
